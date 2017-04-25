@@ -1,3 +1,3 @@
 Welcome to the SurveillanceBot wiki!
 
-*Feel free to add installation notes here ...*
+[How to install SurveillanceBot on Raspbian](https://github.com/ola-ct/surveillancebot/blob/master/INSTALL.md) 
